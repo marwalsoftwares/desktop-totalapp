@@ -1,0 +1,13 @@
+directories:
+  output: dist
+  buildResources: build
+asar: true
+files:
+  - filter:
+      - out/**
+      - native/**
+asarUnpack:
+  - native/**
+win:
+  icon: resources/totalapp.ico
+electronVersion: 39.2.7
